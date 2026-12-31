@@ -1,0 +1,889 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400240001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ahualulco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Alaquines",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240066000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240066000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Aquiles Serdan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Aquismon",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Armadillo de los Infante",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240064000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240064000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Arroyos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240067000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240067000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Avance",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Axtla de Terrazas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cardenas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Catorce",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cedral",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240072000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240072000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Centro Sct San Luis Potosi",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cerritos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cerro de San Pedro",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Charcas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240013000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240013000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad Fernandez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240014000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240014000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad Valles",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240012000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240012000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad del Maiz",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240015000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240015000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Coxcatlan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240071000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240071000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Del Carmen",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240016000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240016000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ebano",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240017000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240017000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Naranjo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240061000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240061000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Fraccion El Refugio",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240018000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240018000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Guadalcazar",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240019000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240019000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Huehuetlan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240063000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240063000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Huisache",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240059000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240059000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jesus Maria",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240020000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240020000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Lagunillas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240060000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240060000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Lomas de Oriente",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240021000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240021000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Matehuala",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240022000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240022000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Matlapa",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240023000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240023000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Mexquitic de Carmona",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240024000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240024000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Moctezuma",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240025000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240025000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Rayon",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240026000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240026000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Rioverde",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240027000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240027000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Salinas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240062000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240062000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Salinas de Hidalgo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240028000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240028000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Antonio",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240029000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240029000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Ciro de Acosta",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240030000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240030000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Luis Potosi",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240031000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240031000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Martin Chalchicuautla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240032000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240032000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Nicolas Tolentino",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240033000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240033000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Vicente Tancuayalab",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240034000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240034000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Catarina",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240035000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240035000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Maria del Rio",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240036000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240036000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santo Domingo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240037000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240037000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Soledad de Graciano Sanchez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240038000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240038000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tamasopo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240039000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240039000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tamazunchale",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240040000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240040000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tampacan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240041000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240041000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tampamolon Corona",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240042000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240042000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tamuin",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240043000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240043000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tancanhuitz",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240044000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240044000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tanlajas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240069000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240069000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tanque de Luna",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240045000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240045000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tanquian de Escobedo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240046000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240046000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tierra Nueva",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240068000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240068000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tlaloc",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240065000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240065000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Valle Alto",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240070000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240070000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Valle Dorado",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240047000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240047000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Vanegas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240048000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240048000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Venado",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240055000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240055000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villa Hidalgo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240056000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240056000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villa Juarez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240049000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240049000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villa de Arista",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240050000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240050000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villa de Arriaga",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240051000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240051000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villa de Guadalupe",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240053000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240053000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villa de Ramos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240054000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240054000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villa de Reyes",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240052000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240052000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villa de la Paz",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240057000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240057000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Xilitla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400240058000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400240058000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Zaragoza",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400240000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400240000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"San Luis Potosi",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

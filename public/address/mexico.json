@@ -1,0 +1,416 @@
+{
+    "api":"mtop.aliexpress.address.country.get",
+    "data":{
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "result":[
+            {
+                "children":[
+                    {
+                        "code":"913400010000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400010000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Aguascalientes",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400020000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400020000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Baja California",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400030000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400030000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Baja California Sur",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400040000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400040000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Campeche",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400050000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400050000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Chiapas",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400060000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400060000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Chihuahua",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400070000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400070000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Ciudad de Mexico",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400080000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400080000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Coahuila de Zaragoza",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400090000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400090000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Colima",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400100000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400100000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Durango",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400110000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400110000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Guanajuato",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400120000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400120000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Guerrero",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400130000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400130000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Hidalgo",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400140000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400140000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Jalisco",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400150000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400150000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Mexico",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400160000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400160000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Michoacan de Ocampo",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400170000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400170000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Morelos",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400180000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400180000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Nayarit",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400190000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400190000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Nuevo Leon",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400200000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400200000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Oaxaca",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400210000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400210000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Puebla",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400220000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400220000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Queretaro Arteaga",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400230000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400230000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Quintana Roo",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400240000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400240000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"San Luis Potosi",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400250000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400250000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Sinaloa",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400260000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400260000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Sonora",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400270000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400270000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Tabasco",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400280000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400280000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Tamaulipas",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400290000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400290000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Tlaxcala",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400300000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400300000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Veracruz Llave",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400310000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400310000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Yucatan",
+                        "type":"PROVINCE"
+                    },
+                    {
+                        "code":"913400320000000000",
+                        "hasChildren":true,
+                        "i18nMap":{
+
+                        },
+                        "id":913400320000000000,
+                        "language":"en_US",
+                        "level":2,
+                        "name":"Zacatecas",
+                        "type":"PROVINCE"
+                    }
+                ],
+                "code":"MX",
+                "hasChildren":true,
+                "i18nMap":{
+
+                },
+                "id":134,
+                "language":"en_US",
+                "level":1,
+                "name":"Mexico",
+                "type":"COUNTRY"
+            }
+        ]
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

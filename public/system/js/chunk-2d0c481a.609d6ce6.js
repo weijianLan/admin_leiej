@@ -1,0 +1,1 @@
+(window["webpackJsonp"]=window["webpackJsonp"]||[]).push([["chunk-2d0c481a"],{"3ab8":function(e,n,c){"use strict";c.r(n);var t=function(){var e=this,n=e.$createElement,c=e._self._c||n;return c("router-view")},u=[],r=c("0c7c"),a={},l=Object(r["a"])(a,t,u,!1,null,null,null);n["default"]=l.exports}}]);

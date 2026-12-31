@@ -1,0 +1,217 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400040001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Calakmul",
+                "type":"CITY"
+            },
+            {
+                "code":"913400040002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Calkini",
+                "type":"CITY"
+            },
+            {
+                "code":"913400040003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Campeche",
+                "type":"CITY"
+            },
+            {
+                "code":"913400040004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Candelaria",
+                "type":"CITY"
+            },
+            {
+                "code":"913400040005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Carmen",
+                "type":"CITY"
+            },
+            {
+                "code":"913400040006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Champoton",
+                "type":"CITY"
+            },
+            {
+                "code":"913400040015000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040015000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad Del Carmen",
+                "type":"CITY"
+            },
+            {
+                "code":"913400040007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Escarcega",
+                "type":"CITY"
+            },
+            {
+                "code":"913400040008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Hecelchakan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400040009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Hopelchen",
+                "type":"CITY"
+            },
+            {
+                "code":"913400040010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Palizada",
+                "type":"CITY"
+            },
+            {
+                "code":"913400040016000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040016000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Pomuch",
+                "type":"CITY"
+            },
+            {
+                "code":"913400040012000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040012000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Sabancuy",
+                "type":"CITY"
+            },
+            {
+                "code":"913400040013000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040013000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Francisco de Campeche",
+                "type":"CITY"
+            },
+            {
+                "code":"913400040014000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040014000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Seybaplaya",
+                "type":"CITY"
+            },
+            {
+                "code":"913400040011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400040011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tenabo",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400040000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400040000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Campeche",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

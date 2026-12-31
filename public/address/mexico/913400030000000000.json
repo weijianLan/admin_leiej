@@ -1,0 +1,205 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400030008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400030008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cabo San Lucas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400030015000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400030015000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad Constitucion",
+                "type":"CITY"
+            },
+            {
+                "code":"913400030001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400030001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Comondu",
+                "type":"CITY"
+            },
+            {
+                "code":"913400030009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400030009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Guerrero Negro",
+                "type":"CITY"
+            },
+            {
+                "code":"913400030012000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400030012000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Heroica Mulege",
+                "type":"CITY"
+            },
+            {
+                "code":"913400030002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400030002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"La Paz",
+                "type":"CITY"
+            },
+            {
+                "code":"913400030003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400030003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Loreto",
+                "type":"CITY"
+            },
+            {
+                "code":"913400030004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400030004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Los Cabos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400030005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400030005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Mulege",
+                "type":"CITY"
+            },
+            {
+                "code":"913400030007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400030007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Puerto Adolfo Lopez Mateos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400030013000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400030013000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Ignacio",
+                "type":"CITY"
+            },
+            {
+                "code":"913400030014000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400030014000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Jose Del Cabo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400030010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400030010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Rosalia",
+                "type":"CITY"
+            },
+            {
+                "code":"913400030011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400030011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Todos Santos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400030006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400030006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villa Alberto Andres Alvarado Aramburo",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400030000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400030000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Baja California Sur",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

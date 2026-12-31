@@ -1,0 +1,277 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400230018000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230018000000,
+                "language":"en_US",
+                "level":3,
+                "name":"3Garantias",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230012000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230012000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Avila Camacho",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Bacalar",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Benito Juarez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230015000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230015000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cancun",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230017000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230017000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Chetumal",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230020000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230020000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Coba",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cozumel",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Felipe Carrillo Puerto",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Isla Mujeres",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jose Maria Morelos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230016000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230016000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Kantunilkin",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Lazaro Cardenas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230021000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230021000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Nachi-cocom",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Othon P. Blanco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230013000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230013000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Palmar",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230019000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230019000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Playa Del Carmen",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Puerto Morelos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230014000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230014000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Martha",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Solidaridad",
+                "type":"CITY"
+            },
+            {
+                "code":"913400230010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400230010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tulum",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400230000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400230000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Quintana Roo",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

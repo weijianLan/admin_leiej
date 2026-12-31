@@ -1,0 +1,169 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400090001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400090001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Armeria",
+                "type":"CITY"
+            },
+            {
+                "code":"913400090011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400090011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad de Armeria",
+                "type":"CITY"
+            },
+            {
+                "code":"913400090012000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400090012000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad de Villa de Alvarez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400090002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400090002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Colima",
+                "type":"CITY"
+            },
+            {
+                "code":"913400090003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400090003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Comala",
+                "type":"CITY"
+            },
+            {
+                "code":"913400090004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400090004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Coquimatlan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400090005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400090005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cuauhtemoc",
+                "type":"CITY"
+            },
+            {
+                "code":"913400090006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400090006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ixtlahuacan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400090007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400090007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Manzanillo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400090008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400090008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Minatitlan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400090009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400090009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tecoman",
+                "type":"CITY"
+            },
+            {
+                "code":"913400090010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400090010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villa de alvarez",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400090000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400090000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Colima",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

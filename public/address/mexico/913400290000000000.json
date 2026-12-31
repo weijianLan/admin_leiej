@@ -1,0 +1,961 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400290001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Acuamanala de Miguel Hidalgo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Amaxac de Guerrero",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Apetatitlan de Antonio Carvajal",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Apizaco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290071000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290071000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Apizaco Celulosa",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Atlangatepec",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Atltzayanca",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Benito Juarez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Calpulalpan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290073000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290073000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Capulac",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290070000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290070000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Celfimex Sa",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290074000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290074000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Centro Sct Tlaxcala",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Chiautempan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Contla de Juan Cuamatzi",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cuapiaxtla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290012000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290012000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cuaxomulco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290013000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290013000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Carmen Tequexquitla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290076000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290076000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Parral",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290014000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290014000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Emiliano Zapata",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290015000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290015000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Espanita",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290016000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290016000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Huamantla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290017000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290017000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Hueyotlipan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290018000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290018000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ixtacuixtla de Mariano Matamoros",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290019000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290019000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ixtenco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290065000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290065000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jose Lopez Portillo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290069000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290069000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jose Maria Morelos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290020000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290020000000,
+                "language":"en_US",
+                "level":3,
+                "name":"La Magdalena Tlaltelulco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290021000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290021000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Lazaro Cardenas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290022000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290022000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Mazatecochco de Jose Maria Morelos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290023000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290023000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Munoz de Domingo Arenas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290024000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290024000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Nanacamilpa de Mariano Arista",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290025000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290025000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Nativitas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290075000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290075000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Palacio de Gobierno Del Estado de Tlaxca",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290026000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290026000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Panotla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290027000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290027000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Papalotla de Xicohtencatl",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290078000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290078000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Preparatoria Corregidora",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290068000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290068000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Rohm And Hass Sa Iqasa",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290028000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290028000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Damian Texoloc",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290029000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290029000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Francisco Tetlanohcan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290030000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290030000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Jeronimo Zacualpan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290031000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290031000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Jose Teacalco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290032000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290032000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Juan Huactzinco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290033000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290033000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Lorenzo Axocomanitla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290034000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290034000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Lucas Tecopilco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290072000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290072000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Manuel",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290035000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290035000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Pablo del Monte",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290036000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290036000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Sanctorum de Lazaro Cardenas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290037000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290037000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Ana Nopalucan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290038000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290038000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Apolonia Teacalco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290039000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290039000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Catarina Ayometla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290077000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290077000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Cruz Industrial",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290040000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290040000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Cruz Quilehtla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290041000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290041000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Cruz Tlaxcala",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290042000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290042000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Isabel Xiloxoxtla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290064000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290064000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Secretaria de Agricultura Ganaderia yde",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290043000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290043000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tenancingo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290044000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290044000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Teolocholco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290045000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290045000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tepetitla de Lardizabal",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290046000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290046000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tepeyanco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290047000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290047000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Terrenate",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290048000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290048000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tetla de la Solidaridad",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290049000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290049000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tetlatlahuca",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290050000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290050000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tlaxcala",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290061000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290061000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tlaxcala de Xicohtencatl",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290051000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290051000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tlaxco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290052000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290052000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tocatlan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290053000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290053000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Totolac",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290054000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290054000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tzompantepec",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290063000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290063000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villa Vicente Guerrero",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290055000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290055000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Xaloztoc",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290056000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290056000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Xaltocan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290057000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290057000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Xicohtzinco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290066000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290066000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Xometla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290062000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290062000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Yauhquemecan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290058000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290058000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Yauhquemehcan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290059000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290059000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Zacatelco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290060000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290060000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ziltlaltepec de Trinidad Sanchez Santos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400290067000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400290067000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Zitlaltepec de Trinidad Sanchez Santos",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400290000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400290000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Tlaxcala",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

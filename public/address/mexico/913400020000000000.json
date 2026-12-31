@@ -1,0 +1,121 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400020001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400020001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ensenada",
+                "type":"CITY"
+            },
+            {
+                "code":"913400020002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400020002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Mexicali",
+                "type":"CITY"
+            },
+            {
+                "code":"913400020003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400020003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Playas de Rosarito",
+                "type":"CITY"
+            },
+            {
+                "code":"913400020008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400020008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Rodolfo Sanchez Taboada (maneadero)",
+                "type":"CITY"
+            },
+            {
+                "code":"913400020006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400020006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Felipe",
+                "type":"CITY"
+            },
+            {
+                "code":"913400020007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400020007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Quintin",
+                "type":"CITY"
+            },
+            {
+                "code":"913400020004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400020004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tecate",
+                "type":"CITY"
+            },
+            {
+                "code":"913400020005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400020005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tijuana",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400020000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400020000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Baja California",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

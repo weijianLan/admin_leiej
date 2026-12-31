@@ -1,0 +1,673 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400110001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Abasolo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Acambaro",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Apaseo el Alto",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Apaseo el Grande",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Atarjea",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Celaya",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110049000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110049000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad Manuel Doblado",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Comonfort",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Coroneo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cortazar",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cueramaro",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Doctor Mora",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110012000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110012000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Dolores Hidalgo Cuna de la Independencia Nacional",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110054000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110054000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Empalme Escobedo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110013000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110013000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Guanajuato",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110014000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110014000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Huanimaro",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110015000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110015000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Irapuato",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110016000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110016000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jaral del Progreso",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110017000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110017000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jerecuaro",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110018000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110018000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Leon",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110050000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110050000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Leon de Los Aldama",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110019000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110019000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Manuel Doblado",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110053000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110053000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Marfil",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110020000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110020000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Moroleon",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110021000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110021000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ocampo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110022000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110022000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Penjamo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110023000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110023000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Pueblo Nuevo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110047000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110047000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Purisima de Bustos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110024000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110024000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Purisima del Rincon",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110052000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110052000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Rincon de Tamayo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110025000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110025000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Romita",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110026000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110026000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Salamanca",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110027000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110027000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Salvatierra",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110028000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110028000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Diego de la Union",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110029000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110029000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Felipe",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110030000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110030000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Francisco del Rincon",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110031000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110031000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Jose Iturbide",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110032000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110032000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Luis de la Paz",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110033000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110033000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Miguel de Allende",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110034000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110034000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Catarina",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110051000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110051000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Cruz Juventino Rosas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110035000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110035000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Cruz de Juventino Rosas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110036000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110036000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santiago Maravatio",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110037000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110037000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Silao",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110048000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110048000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Silao de La Victoria",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110038000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110038000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tarandacuao",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110039000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110039000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tarimoro",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110040000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110040000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tierra Blanca",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110041000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110041000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Uriangato",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110042000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110042000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Valle de Santiago",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110043000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110043000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Victoria",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110044000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110044000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villagran",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110045000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110045000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Xichu",
+                "type":"CITY"
+            },
+            {
+                "code":"913400110046000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400110046000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Yuriria",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400110000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400110000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Guanajuato",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

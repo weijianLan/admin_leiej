@@ -1,0 +1,157 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400010001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400010001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Aguascalientes",
+                "type":"CITY"
+            },
+            {
+                "code":"913400010002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400010002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Asientos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400010003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400010003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Calvillo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400010004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400010004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cosio",
+                "type":"CITY"
+            },
+            {
+                "code":"913400010005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400010005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Llano",
+                "type":"CITY"
+            },
+            {
+                "code":"913400010006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400010006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jesus Maria",
+                "type":"CITY"
+            },
+            {
+                "code":"913400010007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400010007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Pabellon de Arteaga",
+                "type":"CITY"
+            },
+            {
+                "code":"913400010008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400010008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Rincon de Romos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400010009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400010009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Francisco de los Romo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400010010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400010010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Jose de Gracia",
+                "type":"CITY"
+            },
+            {
+                "code":"913400010011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400010011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tepezala",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400010000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400010000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Aguascalientes",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

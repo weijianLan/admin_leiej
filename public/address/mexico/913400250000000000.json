@@ -1,0 +1,433 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400250001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ahome",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Angostura",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Badiraguato",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Choix",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Concordia",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cosala",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Culiacan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250025000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250025000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Culiacan Rosales",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Fuerte",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250027000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250027000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Rosario",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Elota",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Escuinapa",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250026000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250026000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Escuinapa de Hidalgo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250031000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250031000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Estacion Naranjo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250024000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250024000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Guamuchil",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Guasave",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250021000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250021000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Higuera de Zaragoza",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250019000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250019000000,
+                "language":"en_US",
+                "level":3,
+                "name":"La Cruz",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250023000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250023000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Licenciado Benito Juarez (campo Gobierno)",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250032000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250032000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Los Mochis",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250034000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250034000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Madero",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250012000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250012000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Mazatlan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250013000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250013000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Mocorito",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250014000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250014000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Navolato",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250033000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250033000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Penjamo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250022000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250022000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Quila",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250015000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250015000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Rosario",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250016000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250016000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Salvador Alvarado",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250020000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250020000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Blas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250017000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250017000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Ignacio",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250018000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250018000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Sinaloa",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250029000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250029000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Sinaloa de Leyva",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250028000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250028000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Topolobampo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400250030000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400250030000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villa Union",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400250000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400250000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Sinaloa",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

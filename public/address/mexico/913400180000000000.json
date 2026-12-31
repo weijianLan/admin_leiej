@@ -1,0 +1,421 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400180001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Acaponeta",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ahuacatlan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Amatlan de Canas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Bahia de Banderas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180032000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180032000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Bucerias",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Compostela",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Del Nayar",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180033000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180033000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Aguacate",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180025000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180025000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Naranjo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180031000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180031000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Ocotillo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180028000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180028000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Refugio",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180026000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180026000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Emiliano Zapata",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180029000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180029000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Francisco I. Madero (puga)",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Huajicori",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180027000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180027000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Independencia",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ixtlan del Rio",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jala",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180021000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180021000000,
+                "language":"en_US",
+                "level":3,
+                "name":"La Penita de Jaltemba",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"La Yesca",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180023000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180023000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Las Mesitas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180022000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180022000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Las Varas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180024000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180024000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Rincon de Calimayo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Rosamorada",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180012000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180012000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ruiz",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180013000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180013000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Blas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180014000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180014000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Pedro Lagunillas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180015000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180015000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Maria del Oro",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180016000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180016000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santiago Ixcuintla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180017000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180017000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tecuala",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180018000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180018000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tepic",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180019000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180019000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tuxpan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180030000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180030000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villa Hidalgo (el Nuevo)",
+                "type":"CITY"
+            },
+            {
+                "code":"913400180020000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400180020000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Xalisco",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400180000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400180000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Nayarit",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

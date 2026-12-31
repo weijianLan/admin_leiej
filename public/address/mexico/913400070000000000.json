@@ -1,0 +1,253 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400070002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Azcapotzalco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Benito Juarez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070019000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070019000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad de Mexico",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Coyoacan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070018000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070018000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cuajimalpa",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cuajimalpa de Morelos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cuauhtemoc",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070017000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070017000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ecatepec de Morelos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Gustavo A. Madero",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Iztacalco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Iztapalapa",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"La Magdalena Contreras",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Miguel Hidalgo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070012000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070012000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Milpa Alta",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070013000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070013000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tlahuac",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070014000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070014000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tlalpan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070015000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070015000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Venustiano Carranza",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070016000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070016000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Xochimilco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400070001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400070001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"alvaro Obregon",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400070000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400070000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Ciudad de Mexico",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

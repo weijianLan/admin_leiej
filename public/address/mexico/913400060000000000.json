@@ -1,0 +1,925 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400060001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ahumada",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Aldama",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Allende",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Aquiles Serdan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ascension",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Bachiniva",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Balleza",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Batopilas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060075000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060075000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Batopilas de Manuel Gomez Morin",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Bocoyna",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Buenaventura",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Camargo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060012000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060012000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Carichi",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060013000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060013000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Casas Grandes",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060014000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060014000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Chihuahua",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060015000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060015000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Chinipas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060072000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060072000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Colonia Anahuac",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060016000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060016000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Coronado",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060017000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060017000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Coyame del Sotol",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060018000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060018000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cuauhtemoc",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060019000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060019000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cusihuiriachi",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060020000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060020000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Delicias",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060021000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060021000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Dr. Belisario Dominguez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060022000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060022000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Tule",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060023000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060023000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Galeana",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060024000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060024000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Gomez Farias",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060025000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060025000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Gran Morelos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060026000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060026000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Guachochi",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060027000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060027000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Guadalupe",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060028000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060028000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Guadalupe y Calvo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060073000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060073000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Guadalupe yCalvo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060029000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060029000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Guazapares",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060030000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060030000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Guerrero",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060031000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060031000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Hidalgo del Parral",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060032000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060032000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Huejotitan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060033000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060033000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ignacio Zaragoza",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060034000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060034000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Janos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060035000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060035000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jimenez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060071000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060071000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jose Mariano Jimenez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060074000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060074000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Juan Aldama",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060036000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060036000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Juarez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060037000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060037000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Julimes",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060038000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060038000000,
+                "language":"en_US",
+                "level":3,
+                "name":"La Cruz",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060039000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060039000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Lopez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060040000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060040000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Madera",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060041000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060041000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Maguarichi",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060042000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060042000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Manuel Benavides",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060069000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060069000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Manuel Ojinaga",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060043000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060043000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Matachi",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060044000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060044000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Matamoros",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060045000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060045000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Meoqui",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060046000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060046000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Morelos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060047000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060047000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Moris",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060048000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060048000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Namiquipa",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060049000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060049000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Nonoava",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060050000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060050000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Nuevo Casas Grandes",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060051000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060051000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ocampo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060052000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060052000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ojinaga",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060053000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060053000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Praxedis G. Guerrero",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060054000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060054000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Riva Palacio",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060055000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060055000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Rosales",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060056000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060056000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Rosario",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060057000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060057000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Francisco de Borja",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060058000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060058000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Francisco de Conchos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060059000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060059000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Francisco del Oro",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060060000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060060000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Barbara",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060061000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060061000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Isabel",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060070000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060070000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Rosalia de Camargo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060062000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060062000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Satevo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060063000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060063000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Saucillo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060068000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060068000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Temosachi",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060064000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060064000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Temosachic",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060065000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060065000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Urique",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060066000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060066000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Uruachi",
+                "type":"CITY"
+            },
+            {
+                "code":"913400060067000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400060067000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Valle de Zaragoza",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400060000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400060000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Chihuahua",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

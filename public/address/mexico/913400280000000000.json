@@ -1,0 +1,997 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400280001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Abasolo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Aldama",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Altamira",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280046000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280046000000,
+                "language":"en_US",
+                "level":3,
+                "name":"America 8",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Antiguo Morelos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280071000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280071000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Bnospsa",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Burgos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Bustamante",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280051000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280051000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cabras Pintas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Camargo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280069000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280069000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Campestre",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Casas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280063000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280063000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Centro Sct Tamaulipas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280055000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280055000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad Camargo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280048000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280048000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad Gustavo Diaz Ordaz",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad Madero",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280044000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280044000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad Mante",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280061000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280061000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad Miguel Aleman",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280054000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280054000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad Rio Bravo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280049000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280049000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad Tula",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280058000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280058000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad Victoria",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280067000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280067000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Control 3Norte",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cruillas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280066000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280066000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Amate",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Mante",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280074000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280074000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Emilio Martinez Manautou",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280053000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280053000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Estacion Manuel (ursulo Galvan)",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280064000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280064000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Federal",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280062000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280062000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ferrocarril",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280073000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280073000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ferrocarriles Nacionales de Mexico",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280065000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280065000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Germinal",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280012000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280012000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Gomez Farias",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280013000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280013000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Gonzalez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280014000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280014000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Guemez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280015000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280015000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Guerrero",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280016000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280016000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Gustavo Diaz Ordaz",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280079000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280079000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Hacienda Las Bugambilias",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280057000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280057000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Heroica Matamoros",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280017000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280017000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Hidalgo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280056000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280056000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Infonavit",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280018000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280018000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jaumave",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280019000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280019000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jimenez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280081000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280081000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Las Fuentes Secc Aztlan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280078000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280078000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Las Playas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280020000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280020000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Llera",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280072000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280072000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Longoria Prolongacion",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280076000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280076000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Los Picos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280021000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280021000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Mainero",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280022000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280022000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Matamoros",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280023000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280023000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Mendez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280024000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280024000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Mier",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280025000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280025000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Miguel Aleman",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280026000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280026000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Miquihuana",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280052000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280052000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Monterrey",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280045000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280045000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Nueva Ciudad Guerrero",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280027000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280027000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Nuevo Laredo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280028000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280028000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Nuevo Morelos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280029000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280029000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ocampo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280030000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280030000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Padilla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280068000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280068000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Palacio de Gobierno Del Estado de Tamaul",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280031000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280031000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Palmillas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280059000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280059000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Parque Ferroviario Oradel",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280080000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280080000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Parque Industrial",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280032000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280032000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Reynosa",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280047000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280047000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Reynosa 2000",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280077000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280077000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Reynosa 2001",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280033000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280033000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Rio Bravo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280075000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280075000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Roma",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280034000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280034000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Carlos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280035000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280035000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Fernando",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280036000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280036000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Nicolas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280050000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280050000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Sindicato Junta de Aguas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280037000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280037000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Soto la Marina",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280038000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280038000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tampico",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280039000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280039000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tula",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280070000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280070000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Valle Alto 2",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280040000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280040000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Valle Hermoso",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280041000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280041000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Victoria",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280042000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280042000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villagran",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280043000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280043000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Xicotencatl",
+                "type":"CITY"
+            },
+            {
+                "code":"913400280060000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400280060000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Zona Industrial",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400280000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400280000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Tamaulipas",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

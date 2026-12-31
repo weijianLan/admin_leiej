@@ -1,0 +1,13 @@
+.idea
+.vscode
+*.log
+/.env
+/.example.env
+/.composer.json
+/.composer.lock
+/vendor
+/runtime
+.user.ini
+/work_log/*
+
+

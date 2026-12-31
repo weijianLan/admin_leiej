@@ -1,0 +1,589 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400170001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Amacuzac",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Atlatlahucan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Axochiapan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ayala",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170046000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170046000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Calera",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170040000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170040000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Coatetelco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Coatlan del Rio",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cuautla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170039000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170039000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cuautlixco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cuernavaca",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170036000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170036000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Vergel",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Emiliano Zapata",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170037000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170037000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Galeana",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170045000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170045000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Hueyapan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Huitzilac",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jantetelco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jiutepec",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170012000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170012000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jojutla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170013000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170013000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jonacatepec",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170041000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170041000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jonacatepec de Leandro Valle",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170038000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170038000000,
+                "language":"en_US",
+                "level":3,
+                "name":"La Nopalera",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170014000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170014000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Mazatepec",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170015000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170015000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Miacatlan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170016000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170016000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ocuituco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170047000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170047000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Puente Blanco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170017000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170017000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Puente de Ixtla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170044000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170044000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Rosa Treinta",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170018000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170018000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Temixco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170019000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170019000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Temoac",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170020000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170020000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tepalcingo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170021000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170021000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tepoztlan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170022000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170022000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tetecala",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170023000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170023000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tetela del Volcan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170024000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170024000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tlalnepantla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170025000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170025000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tlaltizapan de Zapata",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170026000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170026000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tlaquiltenango",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170027000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170027000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tlayacapan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170028000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170028000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Totolapan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170029000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170029000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Xochitepec",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170043000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170043000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Xoxocotla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170030000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170030000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Yautepec",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170042000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170042000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Yautepec de Zaragoza",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170031000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170031000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Yecapixtla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170032000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170032000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Zacatepec",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170035000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170035000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Zacatepec de Hidalgo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170033000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170033000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Zacualpan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400170034000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400170034000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Zacualpan de Amilpas",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400170000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400170000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Morelos",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

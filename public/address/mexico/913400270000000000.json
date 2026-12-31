@@ -1,0 +1,589 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400270001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Balancan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270029000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270029000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Belisario Dominguez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270043000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270043000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Campo Carrizo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cardenas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Centla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Centro",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270035000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270035000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Centro Delegacional 1",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270045000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270045000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Centro Delegacional 5",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270036000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270036000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Centro Sct Tabasco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Comalcalco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270038000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270038000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Coronel Traconis 2a (el Zapote)",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270041000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270041000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cuauhtemoc",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cunduacan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270020000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270020000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Palmar",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270039000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270039000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Retiro Chico Zapote 2a Secc",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270023000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270023000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Yucateco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Emiliano Zapata",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270027000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270027000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Emiliano Zapata 1a Secc",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270037000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270037000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Francisco Javier Mina",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270022000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270022000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Francisco iMadero Alto 2a Secc",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270033000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270033000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Frontera",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Huimanguillo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270034000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270034000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Independencia 1a Secc",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270019000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270019000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Isamate yChilapilla",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jalapa",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jalpa de Mendez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jonuta",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270046000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270046000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jorge Diaz Serrano",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270031000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270031000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Las Matillas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270047000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270047000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Lerdo de Tejada 1a Secc",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270012000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270012000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Macuspana",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270018000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270018000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Medellin yPigua 2a Seccion",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270032000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270032000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Medellin yPigua 3a Seccion",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270040000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270040000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Miguel Hidalgo 1a Secc",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270013000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270013000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Nacajuca",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270044000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270044000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Palacio Municipal",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270042000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270042000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Palacio de Gobierno Del Estado de Tabasc",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270014000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270014000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Paraiso",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270025000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270025000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Petroleos Mexicanos",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270026000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270026000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Potrerillo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270024000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270024000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Fernando (pueblo Nuevo)",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270030000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270030000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Secretaria de Hacienda yCredito Publico",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270015000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270015000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tacotalpa",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270016000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270016000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Teapa",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270017000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270017000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tenosique",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270028000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270028000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tenosique de Pino Suarez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400270021000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400270021000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Villahermosa",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400270000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400270000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Tabasco",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}

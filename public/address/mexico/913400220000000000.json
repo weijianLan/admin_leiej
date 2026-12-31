@@ -1,0 +1,637 @@
+{
+    "api":"mtop.aliexpress.address.addressinfo.get",
+    "data":{
+        "children":[
+            {
+                "code":"913400220001000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220001000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Amealco de Bonfil",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220002000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220002000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Arroyo Seco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220044000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220044000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Benito Juarez",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220025000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220025000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Boxasni",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220003000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220003000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cadereyta de Montes",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220027000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220027000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Centro Sct Queretaro",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220051000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220051000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cerro Prieto",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220019000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220019000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ciudad de Queretaro",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220004000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220004000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Colon",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220005000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220005000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Corregidora",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220034000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220034000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Cumbres Del Cimatario",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220039000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220039000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Dolores Godoy",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220047000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220047000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Banco",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220035000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220035000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Capulin",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220030000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220030000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Jacal",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220006000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220006000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Marques",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220020000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220020000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Mirador",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220031000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220031000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Prado",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220021000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220021000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Pueblito",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220040000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220040000000,
+                "language":"en_US",
+                "level":3,
+                "name":"El Rosario",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220029000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220029000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Esperanza",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220007000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220007000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Ezequiel Montes",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220037000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220037000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Fovissste",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220050000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220050000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Francisco Villa i",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220008000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220008000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Huimilpan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220032000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220032000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jacarandas",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220009000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220009000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Jalpan de Serra",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220033000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220033000000,
+                "language":"en_US",
+                "level":3,
+                "name":"La Florida",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220045000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220045000000,
+                "language":"en_US",
+                "level":3,
+                "name":"La Magdalena",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220036000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220036000000,
+                "language":"en_US",
+                "level":3,
+                "name":"La Tinaja",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220010000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220010000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Landa de Matamoros",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220026000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220026000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Milpa Alta",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220046000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220046000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Modelo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220042000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220042000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Moderna",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220041000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220041000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Palacio de Gobierno Del Estado de Queret",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220011000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220011000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Pedro Escobedo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220012000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220012000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Penamiller",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220013000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220013000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Pinal de Amoles",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220014000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220014000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Queretaro",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220049000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220049000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Rancho Nuevo",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220043000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220043000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Residencial Italia",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220028000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220028000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Sabino Chico",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220015000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220015000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Joaquin",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220016000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220016000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Juan del Rio",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220048000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220048000000,
+                "language":"en_US",
+                "level":3,
+                "name":"San Pedro Tenango",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220024000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220024000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santa Cruz Nieto",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220022000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220022000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Santiago de Queretaro",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220023000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220023000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Secretaria de Hacienda yCredito Publico",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220017000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220017000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Tequisquiapan",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220018000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220018000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Toliman",
+                "type":"CITY"
+            },
+            {
+                "code":"913400220038000000",
+                "hasChildren":false,
+                "i18nMap":{
+
+                },
+                "id":913400220038000000,
+                "language":"en_US",
+                "level":3,
+                "name":"Vizarron de Montes",
+                "type":"CITY"
+            }
+        ],
+        "code":"913400220000000000",
+        "hasChildren":true,
+        "i18nMap":{
+            "cityNavTitle":"City",
+            "provinceNavTitle":"State",
+            "tipBegin":"Found some issues with city, province or street?",
+            "tipLink":"https://survey.alibaba.com/survey/AM7tUvhym",
+            "tipEnd":"Tap to send feedbacks to us."
+        },
+        "id":913400220000000000,
+        "language":"en_US",
+        "level":2,
+        "name":"Queretaro Arteaga",
+        "type":"PROVINCE"
+    },
+    "ret":[
+        "SUCCESS::调用成功"
+    ],
+    "v":"1.0"
+}
